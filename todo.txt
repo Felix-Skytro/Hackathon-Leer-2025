@@ -1,0 +1,22 @@
+Digitale Helfer für analoge Spiele
+
+
+Die App soll später verschiedene Modieeeen haben wo man eben digital jegliche Spielinformationen mit speichern kann.
+
+- Dart
+    - 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
